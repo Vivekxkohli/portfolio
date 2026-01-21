@@ -14,29 +14,7 @@ const Hero = () => {
                     </a>
                 </div>
 
-                <div className="hero-image">
-                    {/* Geometric Decoration */}
-                    <svg className="hero-decoration" width="400" height="500" viewBox="0 0 100 100" style={{ transform: 'translate(-20px, -20px) scale(1.2)' }}>
-                        {/* Example logo/pattern - simplistic purple lines */}
-                        <defs>
-                            <pattern id="dot-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
-                                <circle cx="2" cy="2" r="1" fill="var(--gray)" style={{ opacity: 0.5 }} />
-                            </pattern>
-                        </defs>
-                        <path d="M10 10 H 40 V 40 H 10 Z" fill="none" stroke="var(--primary)" strokeWidth="0.5" />
-                        <path d="M30 30 H 60 V 60 H 30 Z" fill="none" stroke="var(--primary)" strokeWidth="0.5" />
 
-                        {/* Dot Elements on the right side */}
-                        <rect x="70" y="50" width="20" height="20" fill="url(#dot-pattern)" />
-                    </svg>
-
-                    <div className="hero-img-container"></div>
-                    {/* Status badge */}
-                    <div className="status-badge">
-                        <div className="square"></div>
-                        <span>Currently working on <strong>Portfolio</strong></span>
-                    </div>
-                </div>
             </div>
 
             <style>{`

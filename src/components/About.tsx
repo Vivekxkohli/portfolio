@@ -35,10 +35,7 @@ const About = () => {
                     </div>
                 </div>
 
-                <div className="about-image">
-                    <div className="about-img-container"></div>
-                    <div className="about-img-line"></div>
-                </div>
+
             </div>
 
             <style>{`
