@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-color: #282C33;
+  --primary: #C778DD;
+  --gray: #ABB2BF;
+  --gray-alt: #464a53;
+  --text-main: #FFFFFF;
+  /* Dark Theme Images (Cyberpunk/Tech) */
+  --hero-img: url('/images/hero-dark.png');
+  --about-img: url('/images/about-dark.png');
+}
+
+[data-theme='light'] {
+  --bg-color: #FFFFFF;
+  --primary: #E06C75;
+  /* Slightly different primary or keep same? Using a reddish/pink for contrast or keep purple. Let's stick to purple but maybe darker? */
+  --primary: #C778DD;
+  --gray: #6B7280;
+  --gray-alt: #F3F4F6;
+  --text-main: #282C33;
+  /* Light Theme Images (Same as Dark) */
+  --hero-img: url('/images/hero-dark.png');
+  --about-img: url('/images/about-dark.png');
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: 'Fira Code', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: var(--gray);
+  transition: 0.2s ease-in-out;
+}
+
+a:hover {
+  color: var(--text-main);
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 48px;
+}
+
+.section-header h2 {
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--text-main);
+  margin-right: 16px;
+}
+
+.section-header h2 span {
+  color: var(--primary);
+}
+
+.section-header .line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: var(--primary);
+  max-width: 500px;
+}
+
+button,
+.btn {
+  cursor: pointer;
+  font-family: 'Fira Code', monospace;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--text-main);
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 0 15px rgba(199, 120, 221, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Utilities */
+.text-primary {
+  color: var(--primary);
+}
+
+.text-gray {
+  color: var(--gray);
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
